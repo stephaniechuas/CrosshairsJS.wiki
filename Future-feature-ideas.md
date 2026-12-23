@@ -1,6 +1,6 @@
 ### Register MFE manifests automatically
 
-Today each MFE calls registerManifest itself, in its own code. The idea is to keep that method but stop making developers call it.
+Today each MFE calls registerManifest itself, in its own code. The idea is to stop making developers call it.
 
 • **Build plugin:** the Rsbuild, Rspack and webpack plugins, which teams already add to tag functions and styles, could inject the registerManifest call into each MFE’s bundle. It would run in the browser when the bundle loads.
 
