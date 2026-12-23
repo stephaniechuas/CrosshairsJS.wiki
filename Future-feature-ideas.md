@@ -1,4 +1,4 @@
-# Register MFE manifests automatically
+### Register MFE manifests automatically
 
 Today each MFE calls registerManifest itself, through crosshairsCall, in its own code. The idea is to keep that method but stop making developers call it.
 
